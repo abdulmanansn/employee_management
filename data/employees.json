@@ -1,0 +1,29 @@
+
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Ahmed Ali",
+      "email": "ahmed@example.com",
+      "department": "IT",
+      "position": "Cloud Engineer",
+      "salary": 8000
+    },
+    {
+      "id": 2,
+      "name": "Sara Khan",
+      "email": "sara@example.com",
+      "department": "HR",
+      "position": "HR Manager",
+      "salary": 7500
+    },
+    {
+      "id": 3,
+      "name": "John Smith",
+      "email": "john@example.com",
+      "department": "Finance",
+      "position": "Accountant",
+      "salary": 6500
+    }
+  ]
+}
