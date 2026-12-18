@@ -28,7 +28,7 @@ jobs:
               -u "${{ secrets.DOCKERHUB_USERNAME }}" \
               --password-stdin
 
-            cd /path/to/your/project
+            cd /home/ec2-user/employee-management
 
             echo "Pulling latest application image..."
 
